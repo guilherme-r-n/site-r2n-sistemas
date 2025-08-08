@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+}
+
+header{
+  background-color: #0000cb;
+}
+
+.img-header{
+  width: 11rem;
+  height: 10rem;
+}
+
+main{
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+nav, ul{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  list-style: none;
+}
+
+nav a, .dropbutton{
+  text-decoration: none;
+  color: black;
+  padding: 1rem;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+nav a:hover, .dropdown:hover .dropbutton{
+  background-color: #0000cb;
+  color: #ffffff;
+}
+
+.dropdown{
+  overflow: hidden;
+}
+
+.dropdown-content{
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a{
+  display: block;
+}
+
+.dropdown-content a:hover{
+  background-color: #0000cb;
+}
+
+.dropdown:hover .dropdown-content{
+  display: block;
+}
+
+section{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+h1{
+  color: #0000cb;
+}
+
+h2{
+  color: #0000cb;
+  font-size: 1.2rem;
+}
+
+h3{
+  color: #0000cb;
+  font-size: 1rem;
+}
+
+p{
+  color: black;
+}
+
+.secao-solucoes{
+  display: flex;
+  flex-direction: row;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+
+}
+
+.img-solucoes{
+  width: 10rem;
+  border-radius: 5px;
+}
+
+.contato{
+  width: 150px;
+  text-decoration: none;
+  background-color: #0000cb;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: 20px;
+  transition: background-color 0.3s ease;
+}
+
+footer{
+  display: flex;
+  flex-direction: row;
+  background-color: #FCF9F9;
+  padding: 2rem;
+  text-align: center;
+}
+
+footer a{
+  text-decoration: none;
+  color: black;
+}
+
+footer a:hover{
+  color: #0000cb;
+}
+
+.secoes-footer{
+  margin-left: 0.8rem;
+  margin-right: 0.8rem;
+}
